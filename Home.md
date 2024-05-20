@@ -15,3 +15,5 @@ Key Features:
 Angry Kid is more than just an app; it's a companion in your child's emotional journey, promoting healthy expression and understanding of feelings. Empower your child today with Angry Kid!
 
 https://apps.apple.com/id/app/angry-kid/id6499461061
+
+Developer : Pieter Yoshua Natanael
